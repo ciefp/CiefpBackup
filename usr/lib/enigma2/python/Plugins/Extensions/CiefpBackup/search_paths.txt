@@ -1,0 +1,7 @@
+# CiefpBackup — putanje pretrage
+# Jedna putanja po liniji.
+
+/etc/enigma2/
+/usr/lib/enigma2/python/Plugins/Extensions/
+/etc/tuxbox/config/
+/etc/tuxbox/config/oscam-emu/

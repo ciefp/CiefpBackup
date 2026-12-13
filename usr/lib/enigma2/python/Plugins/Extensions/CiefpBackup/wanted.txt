@@ -1,0 +1,37 @@
+# CiefpBackup — lista željenih fajlova
+# Jedan naziv po liniji. Podržan * (glob) i apsolutna putanja sa /.
+
+# --- API keys ---
+tmdbapikey.txt
+omdbapikey.txt
+groqapikey.txt
+groq.key
+subdlapikey.txt
+subdl_apikey.txt
+opensubtitles_apikey.txt
+tmdb_api_key
+omdb_api_key
+api_keys.conf
+
+# --- personal lists / configs ---
+playlist.txt
+playlists.txt
+e-portals.txt
+e-portals-data.json
+portals.txt
+x-playlists.json
+config.json
+settings.json
+settings
+serviceapp_replaceservicemp3
+# --- oscam ---
+oscam.server
+softcam.key
+
+# --- misc Ciefp ---
+ciefp_translate.conf
+ciefp_language.conf
+ciefpvibes.cfg
+ciefpvibes_last.txt
+ciefpvibes_opendir_settings.json
+ciefpeasysetup_status.json
